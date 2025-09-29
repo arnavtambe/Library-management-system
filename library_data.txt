@@ -1,0 +1,8 @@
+Java Programming,James Gosling,1001,true
+Data Structures,Robert Lafore,1002,true
+Head First Java,Kathy Sierra,1003,true
+Effective Java,Joshua Bloch,1004,true
+A Digital Comic,Jatin Sharma,561981,true
+A magic beside glory,Prajwal idekar,1234,true
+The brown boy,Eden wesk,6547,true
+theif,arnva,5689,true
